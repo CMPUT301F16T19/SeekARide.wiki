@@ -21,3 +21,5 @@ Profile: a user's information, including but not limited to their username, pass
 Account: same as Profile
 
 Request: a request made by a rider seeking a driver to drive them someplace. Consists of a start and end location and a fare
+
+Driver-mode: a set of functionalities of the app that allow the user to search for ride requests from riders and give them rides
