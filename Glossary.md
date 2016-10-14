@@ -11,3 +11,9 @@ Rider-mode: a set of functionalities of the app that allow the user to request r
 Driver: a User who is using the app in driver-mode
 
 Driver-mode: a set of functionalities of the app that allow the user to search for ride requests from riders and give them rides
+
+Profile: a user's information, including but not limited to their username, password, car details, phone number, and email address
+
+Account: same as Profile
+
+Request: a request made by a rider seeking a driver to drive them someplace. Consists of a start and end location and a fare
