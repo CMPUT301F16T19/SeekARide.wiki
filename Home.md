@@ -2,7 +2,9 @@ Welcome to the SeekARide wiki!
   
 #Terms and Definitions
 User: A person who will use this application for its intended purpose of coordinating rides.
+  
 Ride: The act of transporting a user between two specified locations.
+  
 Account: A collection of information specific to one user.
   
 #Requirements Specification
