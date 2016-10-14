@@ -7,6 +7,12 @@ Ride: The act of transporting a user between two specified locations.
   
 Account: A collection of information specific to one user.
   
+Profile: Another name for account.
+  
+Nickname: An user-defined alias for that user that is not necessarily the same as their username. 
+  
+
+  
 #Requirements Specification
 ##Use Cases
   
