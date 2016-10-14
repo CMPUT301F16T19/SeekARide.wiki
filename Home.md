@@ -1,5 +1,5 @@
 Welcome to the SeekARide wiki!
-  
+             
 #Images
   
 This is the User Interface thus far:
