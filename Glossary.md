@@ -1,5 +1,7 @@
 App: the project in development on this repository
 
+SeekARide: the name of the app
+
 User: any person using the app
 
 Rider: a user who is using the app in rider-mode
