@@ -1,0 +1,1 @@
+[This project is under the GNU license. It is described here.](https://github.com/CMPUT301F16T19/SeekARide/blob/master/LICENSE.txt)
