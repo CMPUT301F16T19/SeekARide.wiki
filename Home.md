@@ -18,3 +18,10 @@ Here are 2 sample storyboard sequence, one for a rider, and one for a driver:
   
 ![](https://github.com/CMPUT301F16T19/SeekARide/blob/master/docs/storyboard.png) 
   
+#Release Planning
+###Part 4 goals:
+Get all screens up (0.5 Week)
+Be able to move to every screen (1 Week)
+Be able to create accounts (2 weeks)
+Be able to edit Accounts (0.5 week)
+Be able to submit and cancel requests (offline) (2 weeks)
