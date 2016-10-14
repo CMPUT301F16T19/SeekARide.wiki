@@ -1,5 +1,12 @@
 Welcome to the SeekARide wiki!
-             
+  
+#Requirements Specification
+##Use Cases
+  
+##Test Cases
+The preliminary test cases can be found [here](https://github.com/CMPUT301F16T19/SeekARide/blob/master/app/src/test/java/com/c301t19/cs/ualberta/seekaride/TestCases.java)
+
+           
 #Images
   
 This is the User Interface thus far:
@@ -10,3 +17,4 @@ Here are 2 sample storyboard sequence, one for a rider, and one for a driver:
   
   
 ![](https://github.com/CMPUT301F16T19/SeekARide/blob/master/docs/storyboard.png) 
+  
