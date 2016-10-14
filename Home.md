@@ -1,9 +1,5 @@
 Welcome to the SeekARide wiki!
   
-  
-  
-  
-
 This is the User Interface thus far:
 ![](https://github.com/CMPUT301F16T19/SeekARide/blob/master/docs/UI.png)
 
