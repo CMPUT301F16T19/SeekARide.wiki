@@ -19,5 +19,11 @@ MC: Nothing outside part 2 (studying)/UML)
 
 Phillip: Nothing outside part 2 (studying/UML)
 
+Nov 3, 2016
 
+Phillip: researched Google maps. Decided that Google maps is not suitable. Use OSM. Will start implementing OSM. No blockers
+MJ: created activity UIs
+MC: worked on Rider and Driver classes well as their test cases. Will continue implementing
+Harold: will work on integrating Rider and Driver classes with activities
+Tommy: worked on Elasticsearch. not working yet but will work soon. blockers: test cases are difficult to work with
 
