@@ -1,0 +1,3 @@
+Write handles the different textboxes. Either it writes what's in the textboxes to an String variable, or it is prepared to write something to those textboxes. Which one it does depends on the activity it is in. 
+
+Write is not complete as of Nov.12 2016, so it needs to be worked on. I don't know how things are written to Driver, Rider, or Request right now, so I'm not sure if they are the appropriate variables, or how to fill the textboxes, or how to record information to Driver, Rider, or Request. 
