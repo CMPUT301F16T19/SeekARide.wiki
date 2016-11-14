@@ -1,8 +1,6 @@
 UPDATED RELEASE PLAN
 
 Week 5
-* Users can create a profile with a unique username and contact info (US 03.01.01)
-* Users can edit the contact information in their profiles (US 03.02.01)
 * Users can display contact information for a user given its username (US 03.03.01)
 * Riders receive notification if their requests are accepted (US 01.03.01)
 * Riders can confirm the completion of their requests and enable payment (US 01.07.01)
