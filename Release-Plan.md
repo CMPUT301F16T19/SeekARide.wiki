@@ -5,7 +5,6 @@ Week 5
 * Users can edit the contact information in their profiles (US 03.02.01)
 * Users can display contact information for a user given its username (US 03.03.01)
 * Riders receive notification if their requests are accepted (US 01.03.01)
-* Riders can cancel their requests (US 01.04.01)
 * Riders can confirm the completion of their requests and enable payment (US 01.07.01)
 * Riders can confirm driver's acceptances from a list (US 01.08.01)
 * Drivers can accept payment after a request is completed (US 05.01.01)
