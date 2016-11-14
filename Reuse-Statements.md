@@ -3,3 +3,15 @@ http://stackoverflow.com/questions/4674850/converting-a-sentence-string-to-a-str
 
 http://stackoverflow.com/questions/157944/create-arraylist-from-array
 2016-11-12, 4:53 PM, author Tom
+
+https://github.com/MKergall/osmbonuspack/wiki/Tutorial_0
+2016-11-17, 6:00 PM, author MKer
+
+Licence for jest-droid:
+http://www.apache.org/licenses/LICENSE-2.0
+
+Licence for osmbonuspack:
+https://github.com/MKergall/osmbonuspack/blob/master/LICENSE.md
+
+Licence for robotium:
+https://github.com/RobotiumTech/robotium/blob/master/LICENSE
