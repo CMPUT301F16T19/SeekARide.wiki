@@ -7,8 +7,8 @@ http://stackoverflow.com/questions/157944/create-arraylist-from-array
 https://code.tutsplus.com/tutorials/android-from-scratch-understanding-adapters-and-adapter-views--cms-26646
 2016-10-01, author Ashraff Hathibelagal
 
-http://stackoverflow.com/questions/6493517/detect-if-android-device-has-internet-connection/6493572#6493572
-2016-11-16, author THelper
+http://stackoverflow.com/questions/18632823/how-to-monitor-network-status-in-android
+2016-11-16, author Cjames
 
 https://github.com/MKergall/osmbonuspack/wiki/Tutorial_0
 2016-11-17, 6:00 PM, author MKer
