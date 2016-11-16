@@ -4,6 +4,9 @@ http://stackoverflow.com/questions/4674850/converting-a-sentence-string-to-a-str
 http://stackoverflow.com/questions/157944/create-arraylist-from-array
 2016-11-12, 4:53 PM, author Tom
 
+https://code.tutsplus.com/tutorials/android-from-scratch-understanding-adapters-and-adapter-views--cms-26646
+2016-10-01, author Ashraff Hathibelagal
+
 https://github.com/MKergall/osmbonuspack/wiki/Tutorial_0
 2016-11-17, 6:00 PM, author MKer
 
