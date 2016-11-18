@@ -27,3 +27,20 @@ MC: worked on Rider and Driver classes well as their test cases. Will continue i
 Harold: will work on integrating Rider and Driver classes with activities
 Tommy: worked on Elasticsearch. not working yet but will work soon. blockers: test cases are difficult to work with
 
+
+Thursday November 17, 2016
+SCRUM meeting
+
+Everyone worked on project part 4
+
+MJ: was working on UI, will work on notifications and phone call, no blockers
+
+Tommy: implemented elastic search and connected GUI to model, , have 2 labs and presentation monday
+
+Phillip: worked on map implementation, will work on locational elastic search, not much blockers other than engineering
+
+MC: worked on test cases and constructed classes, will work on new test cases, no blockers
+
+Harold: worked on activities, will work on activities, no blockers
+
+
