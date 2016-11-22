@@ -1,3 +1,6 @@
+http://simpleandroidtutorials.blogspot.ca/2012/06/periodically-update-data-from-server-in.html
+2016-11-12, 3:02 PM, author Nirali
+
 http://stackoverflow.com/questions/4674850/converting-a-sentence-string-to-a-string-array-of-words-in-java
 2016-11-12, 4:53 PM, author helloworld922
 
