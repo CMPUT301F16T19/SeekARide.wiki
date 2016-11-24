@@ -1,3 +1,6 @@
+http://stackoverflow.com/questions/5645789/how-to-set-underline-text-on-textview
+2016-11-23, 8:39 PM, author toxa_xa
+
 http://simpleandroidtutorials.blogspot.ca/2012/06/periodically-update-data-from-server-in.html
 2016-11-12, 3:02 PM, author Nirali
 
