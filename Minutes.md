@@ -44,3 +44,26 @@ MC: worked on test cases and constructed classes, will work on new test cases, n
 Harold: worked on activities, will work on activities, no blockers
 
 
+Thursday 24th November
+SCRUM Meeting
+
+MJ: Finished notifications, phone call, and email. I'll get the javadocs updated, and Use Cases. No blockers.
+
+Harold: Did nothing. Will work on test cases, and testing the app. No Blockers.
+
+Tommy: Helped with notifications, worked on offline functionality, and other stuff. Will finish offline functionality. 307 project is due.
+
+MC: Did Test Cases, last test case is giving some problems. Price per kilometer test. 307 project is due, and last project due tomorrow. 
+
+Phil: Finished connecting the Map activities. Started on searching by location by elasticsearch. No blockers.
+
+What needs to be done: 
+Update UML
+Java Doc Commenting
+Refactoring
+Debugging
+Video
+Search by Location
+Offline functionality 
+Some test cases
+Testing
