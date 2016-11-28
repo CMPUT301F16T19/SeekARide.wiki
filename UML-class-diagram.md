@@ -1,1 +1,1 @@
-![](https://github.com/CMPUT301F16T19/SeekARide/blob/master/docs/Part5.dia)
+![](https://github.com/CMPUT301F16T19/SeekARide/blob/master/docs/Part5.png)
